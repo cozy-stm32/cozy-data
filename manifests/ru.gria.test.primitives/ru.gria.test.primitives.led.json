@@ -1,0 +1,58 @@
+{
+  "buses": [
+    {
+      "assignments": {
+        "sig": "ANODE"
+      },
+      "configs": [
+        {
+          "name": "on/off",
+          "params": {
+            "default": "low"
+          },
+          "role": "output"
+        },
+        {
+          "kind": "runtime",
+          "name": "pwm",
+          "params": {
+            "carrierHz": "1000"
+          },
+          "rate": {
+            "maxHz": 1000,
+            "minHz": 1000,
+            "targetHz": 1000
+          },
+          "role": "pwm"
+        }
+      ],
+      "kind": "signal",
+      "name": "Control",
+      "params": {}
+    }
+  ],
+  "category": "LED / Diode",
+  "codeSource": {
+    "kind": "git",
+    "product": "LED",
+    "tag": "0.1.0",
+    "url": "http://cozynest.loc:3000/GRiA/TestDevices.git",
+    "isPrivate": true
+  },
+  "iconName": "lightbulb",
+  "id": "ru.gria.test.primitives.led",
+  "name": "LED",
+  "pins": [
+    {
+      "label": "ANODE",
+      "role": "output"
+    },
+    {
+      "label": "CATHODE",
+      "role": "ground"
+    }
+  ],
+  "schemaVersion": 1,
+  "summary": "Светодиод с цифровым управлением и яркостью через ШИМ.",
+  "vendorName": "GRiA"
+}

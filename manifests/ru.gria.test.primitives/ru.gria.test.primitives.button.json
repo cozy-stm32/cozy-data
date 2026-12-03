@@ -1,0 +1,63 @@
+{
+  "buses": [
+    {
+      "assignments": {
+        "sig": "P1"
+      },
+      "configs": [
+        {
+          "name": "pullUp",
+          "params": {
+            "pull": "up"
+          },
+          "role": "input"
+        },
+        {
+          "name": "pullDown",
+          "params": {
+            "pull": "down"
+          },
+          "role": "input"
+        },
+        {
+          "name": "pressIRQ",
+          "params": {
+            "edge": "falling",
+            "pull": "up"
+          },
+          "role": "interrupt"
+        },
+        {
+          "name": "pressIRQHigh",
+          "params": {
+            "edge": "rising",
+            "pull": "down"
+          },
+          "role": "interrupt"
+        }
+      ],
+      "kind": "signal",
+      "name": "Button",
+      "params": {}
+    }
+  ],
+  "category": "Input",
+  "codeSource": {
+    "kind": "git",
+    "product": "Button",
+    "tag": "0.1.0",
+    "url": "http://cozynest.loc:3000/GRiA/TestDevices.git",
+    "isPrivate": true
+  },
+  "id": "ru.gria.test.primitives.button",
+  "name": "Button",
+  "pins": [
+    {
+      "label": "P1",
+      "role": "input"
+    }
+  ],
+  "schemaVersion": 1,
+  "summary": "Кнопка с настраиваемой подтяжкой, антидребезгом и событием EXTI.",
+  "vendorName": "GRiA"
+}
